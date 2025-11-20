@@ -1,0 +1,15 @@
+
+data/data_split/train.json
+data/data_split/val.json
+data/images
+
+Fact Extraction and VERification_files/
+
+
+
+#knowledge_store/
+
+
+knowledge_store/data/image_related
+knowledge_store/data/text_related
+knowledge_store/val

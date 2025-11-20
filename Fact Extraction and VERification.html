@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<!-- saved from url=(0026)https://fever.ai/task.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Fact Extraction and VERification</title>
+    <link rel="stylesheet" type="text/css" href="./Fact Extraction and VERification_files/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="./Fact Extraction and VERification_files/google-fonts.css">
+    <link rel="stylesheet" type="text/css" href="./Fact Extraction and VERification_files/style.css">
+    <link rel="stylesheet" href="./Fact Extraction and VERification_files/bootstrap-icons.css">
+    
+    
+<style type="text/css" id="operaUserStyle"></style></head>
+<body>
+
+
+<nav class="navbar navbar-dark navbar-expand-lg px-3" style="background-color: #506ea0;">
+    <a class="navbar-brand" href="https://fever.ai/">
+        <img src="./Fact Extraction and VERification_files/logo_white_sm.png" width="66" height="30" class="d-inline-block align-top" alt="Fact Extraction and VERification logo">
+        <!--Fact Extraction and VERification-->
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto justify-content-end">
+            <li class="nav-item">
+                <a class="nav-link " href="https://fever.ai/index.html">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link " href="https://fever.ai/workshop.html">Workshop</a>
+            </li>
+
+            
+            <li class="nav-item">
+                <a class="nav-link active" href="https://fever.ai/task.html">Shared Task</a>
+            </li>
+            
+
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle  " href="https://fever.ai/task.html#" id="navbarDropdownDatasets" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Datasets
+                </a>
+                <div class="dropdown-menu fixed-top" aria-labelledby="navbarDropdownDatasets">
+                    
+                        <a class="dropdown-item" href="https://fever.ai/dataset/fever.html">FEVER (2018)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/dataset/adversarial.html">FEVER 2.0 (2019)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/dataset/feverous.html">FEVEROUS (2021)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/dataset/averitec.html">AVERITEC (2024)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/dataset/averitec.html">AVERITEC 2.0 (2025)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/dataset/averimatec.html">AVERIMATEC (2026)</a>
+                    
+                    <a class="dropdown-item" href="https://fever.ai/dataset_viewer/averitec/0.html">Dataset Viewer</a>
+
+                </div>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " href="https://fever.ai/task.html#" id="navbarDropdownWorkshops" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Past Workshops
+                </a>
+                <div class="dropdown-menu fixed-top" aria-labelledby="navbarDropdownWorkshops">
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2018/workshop.html">FEVER (2018)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2019/workshop.html">FEVER 2.0 (2019)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2020/workshop.html">FEVER 3 (2020)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2021/workshop.html">FEVER 4 (2021)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2022/workshop.html">FEVER 5 (2022)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2023/workshop.html">FEVER 6 (2023)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2024/workshop.html">FEVER 7 (2024)</a>
+                    
+                        <a class="dropdown-item" href="https://fever.ai/2025/workshop.html">FEVER 8 (2025)</a>
+                    
+                </div>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle " href="https://fever.ai/task.html#" id="navbarDropdownTasks" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Past Shared Tasks
+                </a>
+                <div class="dropdown-menu fixed-top" aria-labelledby="navbarDropdownTasks">
+                   
+                        <a class="dropdown-item" href="https://fever.ai/2018/task.html">FEVER (2018)</a>
+                   
+                        <a class="dropdown-item" href="https://fever.ai/2019/task.html">FEVER 2.0 (2019)</a>
+                   
+                        <a class="dropdown-item" href="https://fever.ai/2021/task.html">FEVEROUS (2021)</a>
+                   
+                        <a class="dropdown-item" href="https://fever.ai/2024/task.html">AVeriTeC (2024)</a>
+                   
+                        <a class="dropdown-item" href="https://fever.ai/2025/task.html">AVeriTeC 2.0 (2025)</a>
+                   
+
+                </div>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+
+<section class="mt-5 mb-5" id="about">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-10 mx-auto">
+                <h1 class="text-center mb-4">AVerImaTeC Shared Task</h1>
+                <h4>Citations</h4>
+                <p>
+                    <a href="https://arxiv.org/abs/2505.17978">AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web</a>
+                    <br>
+                    Rui Cao, Zifeng Ding, Zhijiang Guo, Michael Schlichtkrull, Andreas Vlachos
+                    <br>
+                    <em>Contains guidelines for the AVerImaTeC Shared Task</em>
+                </p>
+                        <pre style="color:brown">@article{cao2025averimatec,
+  title={AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web},
+  author={Cao, Rui and Ding, Zifeng and Guo, Zhijiang and Schlichtkrull, Michael and Vlachos, Andreas},
+  journal={arXiv preprint arXiv:2505.17978},
+  year={2025}
+}
+}</pre>
+        </div>
+        </div>
+
+
+        <div class="row mb-5">
+            <div class="col-xl-10 mx-auto">
+
+
+                <h4>Key Dates</h4>
+                <ul>
+                    <li style="color: black">Challenge Launch: <strong>September 29, 2025</strong></li>
+                    <li style="color: black">Training/Dev Data Release: <strong>September 29, 2025</strong></li>
+                    <li style="color: black">Testing Begins: <strong>November 28, 2025</strong></li>
+                    <li style="color: black">Shared task system Closes: <strong>December 2, 2025</strong></li>
+                    <li style="color: black">Results Announced: <strong>December 9, 2025</strong></li>
+                     <li style="color: black"><a href="https://openreview.net/group?id=eacl.org/EACL/2026/Workshop">Shared Task Paper deadline for Workshop</a>: <strong>December 19, 2025</strong></li>
+                    <li style="color: black">Notification deadline: <strong>January 23, 2025</strong></li>
+                    <li style="color: black">Camera-ready deadline: <strong>February 3, 2025</strong></li>
+
+                </ul>
+
+
+
+                <h4><a id="Task_Definition_11"></a>Task Definition</h4>
+                <p>The AVerImaTeC challenge aims to evaluate the ability of systems to verify real-world image-text claims with evidence from the Web.</p>
+                <ul>
+                    <li>Given an image-text claim and its metadata, the systems must retrieve evidence (consisting of text and/or images) that supports and/or refutes the claim, either from the Web or from the document and image evidence collection provided by the organisers..</li>
+                    <li>According to the <a href="https://aclanthology.org/2022.emnlp-main.397/">evidence principle in fact-checking</a>, all evidence should be published before the claim date.</li>
+                    <li>Using this evidence, label the claim as <strong>Supported</strong>, <strong>Refuted</strong> given the evidence, <strong>Not Enough Evidence</strong> (if there isn't sufficient evidence to either support or refute it) or <strong>Conflicting Evidence/Cherry-picking</strong> (if the claim has both supporting and refuting evidence).</li>
+                    <li>A response will be considered correct only if both the label is correct and the evidence adequate. As evidence retrieval evaluation is non-trivial to perform automatically, the participants will be asked to help evaluate it manually to assess the systems fairly.</li>
+                </ul>
+                <p>To learn more about the task read the dataset description paper <a href="https://arxiv.org/abs/2505.17978">AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web</a>, and go to the <a href="https://fever.ai/task.html">shared task webpage</a>. You can find the call for papers in our <a href="https://fever.ai/workshop.html">workshop page</a>.</p>
+
+
+                <h4>Data</h4>
+                <p>
+                    The participants are given access to the training and development datasets of the AVerImaTeC paper
+                    available <a href="https://huggingface.co/datasets/Rui4416/AVerImaTeC">here</a>.
+                    In addition, we provide a <a href="https://drive.google.com/drive/folders/1vjy7mjA4NTuLQfPh5-NZFpaxn8_H9rUs?usp=sharing">static knowledge store</a> for each claim as compiled by
+                    searching the Web using the Google API <a href="https://github.com/abril4416/AVerImaTeC">here</a>. It is guaranteed to contain the right evidence, so that
+                    participants do not need to use a search engine to develop their approaches.
+                    The datasets are distributed in the JSONL format with
+                    one example per line (see <a href="http://jsonlines.org/">http://jsonlines.org</a> for more details). The data can be downloaded on the
+                    <a href="https://fever.ai/dataset/averimatec.html">AVerImaTeC Dataset page</a>.
+                </p><p>
+
+                </p><h4>Data Format used for submission to the leaderboard during development</h4>
+                <p>Before the release of the testing data, you can submit your predictions on the development split to our <a href="https://huggingface.co/spaces/FEVER-IT/AVerImaTeC">Huggingface competition page</a>, to familiarize yourself with the output requirement/format of your system’s predictions.</p>
+                <p>When submitting system predictions, you need to specify the system name. We will use the team name you specified on Huggingface when we compile the final results of the challenge.</p>
+
+                <p>The data are distributed in the .JSON format with one example per line (see <a href="http://jsonlines.org/">http://jsonlines.org</a> for more details).
+                </p><p>Each JSON Object (i.e., prediction) is a dictionary, containing three essential keys: id, evidence, verdict:</p>
+                <ul>
+                    <li><code style="display: inline;">id</code>: The index of the image-text claim. </li>
+                    <li><code style="display: inline;">questions</code>: The generated essential questions for verifying the image-text claim. </li>
+                    <li><code style="display: inline;">evidence</code>: The retrieved evidence for verifying the claim. </li>
+                        <ul>
+                            <li>The length of the evidence list denotes the number of retrieved evidence pieces.</li>
+                            <li>Each item in the evidence list is a dictionary with two keys, <strong>text</strong> and <strong>images</strong>, representing the image part and textual part of evidence, respectively.</li>
+                            <li><code style="display: inline;">text</code>: The textual part of a piece of evidence. If the evidence is multimodal, images in the textual part of evidence are represented with placeholders (e.g., [IMG_1], [IMG_2], ...).</li>
+                            <li><code style="display: inline;">images</code>: A list, containing all images in a piece of multimodal evidence. It could be an empty list if the evidence is text-only. Each item in the image list is an encoded image representation with Base64.</li>
+
+                        </ul>
+                    <li><code style="display: inline;">verdict</code>: The predicted varacity label of the claim. </li>
+                    <li><code style="display: inline;">justification</code>: A textual justification that explains how a verdict can be reached on the basis of the evidence found. </li>
+
+
+
+
+
+
+
+
+                </ul>
+                <p>The example of the submission can be found <a href="https://github.com/abril4416/AVerImaTeC?tab=readme-ov-file">here</a>. To submit your prediction to our <a href="https://huggingface.co/spaces/FEVER-IT/AVerImaTeC">Huggingface competition page</a>, you prediction <strong> MUST </strong> be a .CSV file named as <strong>submission.csv</strong> due to Hugging Face specifications. </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h4>System Description Paper</h4>
+                <p>
+                    You may submit a system description paper, describing the system's method, how it has been trained, the evaluation, and possibly an error analysis to
+                    understand strengths and weaknesses of the proposed system. The system description paper must be submitted as a PDF, consisting of a maximum of eight
+                    pages (for most description papers four to six pages will be sufficient) of content plus unlimited pages for bibliography.
+                    Submissions must follow the ACL 2026 two-column format, using the LaTeX style files or Word templates or the Overleaf template from the
+                    official ACL website. Please submit your system description papers <a href="https://openreview.net/group?id=eacl.org/EACL/2026/Workshop">here</a>.
+                </p>
+                <p>
+                    NB: System Description papers are reviewed in a <strong>single-blind</strong> review process. Thus, your manuscript
+                    may contain authors' names and information that would reveal your identity (e.g. team name, score, and rank at the shared task).
+                    Also note that at least one author of the system description paper will have to register as a reviewer for the FEVER Workshop.
+                </p>
+
+                <h4>Baseline system</h4>
+                <p>
+                    The implementation of the Baseline system can be found on our <a href="https://github.com/abril4416/AVerImaTeC?tab=readme-ov-file">Github repository</a>.
+
+
+
+
+                </p>
+
+                <h4>Scoring</h4>
+
+
+
+
+
+
+                <p>The AVerImaTeC scoring follows a similar approach to previous FEVER shared tasks and considers the correctness of the verdict label conditioned on the correctness of the evidence retrieved. The label will only be considered correct if the recall score between the provided evidence and the annotated evidence is at least 0.3. The scoring script can be found on the <a href="https://fever.ai/dataset/averimatec.html">AVerImaTeC Dataset page</a>. A detailed explanation of the scoring metric can be found in <a href="https://arxiv.org/pdf/2505.17978">this paper</a>.</p>
+                <p>In addition to conditional accuracy which is the main evaluation metric, we will report the following scores for each submission:</p>
+                <ul>
+                    <li> <strong>Question Score</strong>: We adopt a reference-based evaluation mechanism for question evaluation, which assesses how well models ask essential questions for image-text claim verification.</li>
+                    <li> <strong>Evidence Score</strong>: We adopt a reference-based evaluation mechanism for evidence evaluation, which compares model predicted evidence with human annotated one. </li>
+                    <li> <strong>Verdict Accuracy</strong>: We report a conditional accuracy for verdict prediction. The accuracy of a verdict prediction is considered only if the associated evidence score exceeds a predefined threshold λ (set as 0.3 in the competition), otherwise the claim is considered to be labeled incorrectly.</li>
+                    <li> <strong>Justification Score</strong>: We report a reference-based evaluation score for generated justifications by comparing against the human annotated ones. Similar to verdict prediction, we use a conditional justification score that only considers a justification only if the associated evidence score exceeds the predefined threshold.</li>
+                </ul>
+
+                <h6>FAQs</h6>
+                <p><strong>Q: The evidence must be in the format of QA pairs?</strong></p>
+                <p>A: If you don't have the evidence as question-answer pairs, you should submit the same JSON format just omitting the question field.</p>
+
+
+
+
+                <p><strong>Q: Are the metadata (e.g., fact-checking strategies, claim types) provided in Test set?</strong></p>
+                <p>A: Recognising the claim type and the fact checking strategies are part of performing the fact-check, thus we won't be giving them for the test data. But we hope you find their annotations in the training and development data.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<footer class="footer bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-12 footer_text">
+            <a href="https://join.slack.com/t/feverworkshop/shared_invite/zt-4v1hjl8w-Uf4yg~diftuGvj2fvw7PDA">Contact us on Slack</a><br>
+            </div>
+            <div class="col-xl-12 footer_text build_info">
+                
+                Build info: refs/heads/live build 365<br>Last updated: 2025-10-17T12:17:09.094598
+                
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<script src="./Fact Extraction and VERification_files/jquery-3.6.0.min.js.download"></script>
+<script src="./Fact Extraction and VERification_files/popper.js.download"></script>
+<script src="./Fact Extraction and VERification_files/bootstrap.min.js.download"></script>
+
+<script>
+    const offsetFromUTC = Math.floor(new Date().getTimezoneOffset() / 60);
+    const offsetFromPuntaCana = offsetFromUTC+1;
+    const originalHours = $('.event-time').map(function() {
+        return [$(this).text().trim().split(/:|-/)];
+    });
+
+    $('input:radio[name=timezone]').on('change', function (){
+        $('.event-time').each(
+            function(index){
+                if ($(this).text().trim() !== '') {
+                    const times = originalHours[index];
+                    let offset;
+                    if ($('#timezone-local').is(":checked"))
+                        offset = offsetFromPuntaCana;
+                    else
+                        offset = 0;
+                    let hour1 = parseInt(times[0]) - offset;
+                    let hour2 = parseInt(times[2]) - offset;
+                    $(this).text(hour1 + ':' + times[1] + '-' + hour2 + ':' + times[3]);
+                }
+            })
+        }
+    );
+</script>
+
+
+
+
+
+
+</body></html>
